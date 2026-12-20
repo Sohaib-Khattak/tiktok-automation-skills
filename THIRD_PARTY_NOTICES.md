@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-This repository (`Sohaib-Khattak/tiktok-skills`) is based on open-source software licensed under the MIT License.
+This repository (`Sohaib-Khattak/tiktok-automation-skills`) is based on open-source software licensed under the MIT License.
 
 ## Upstream Attribution
 

@@ -8,8 +8,8 @@
     "email": "sohaibktk.9058@gmail.com"
   },
   "license": "MIT",
-  "homepage": "https://github.com/Sohaib-Khattak/tiktok-skills",
-  "repository": "https://github.com/Sohaib-Khattak/tiktok-skills",
+  "homepage": "https://github.com/Sohaib-Khattak/tiktok-automation-skills",
+  "repository": "https://github.com/Sohaib-Khattak/tiktok-automation-skills",
   "keywords": [
     "tiktok",
     "short-form-video",
@@ -34,7 +34,7 @@
       "Read",
       "Write"
     ],
-    "websiteURL": "https://github.com/Sohaib-Khattak/tiktok-skills",
+    "websiteURL": "https://github.com/Sohaib-Khattak/tiktok-automation-skills",
     "defaultPrompt": [
       "Script a 3-second hook for my video idea.",
       "Write the caption, hashtags, and TikTok settings.",
